@@ -1,6 +1,4 @@
-# Data Source
-
-## Set up a Google Sheet
+# Set up a Google Sheet
 
 Create a new Google Sheet using the first row for column names.
 
@@ -8,7 +6,7 @@ Make it public:
 * Using the **Share** button, turn link sharing on to "Anyone on the internet with this link can view".
 * Go to File -> Publish to the Web, and Publish the entire document as a webpage.
 
-##  Find the SPREADSHEET ID
+#  Find the SPREADSHEET ID
 
 Find the `SPREADSHEET ID` in the URL and save it somewhere:
 
@@ -18,7 +16,7 @@ Example:
 * URL: https://docs.google.com/spreadsheets/d/15oORluAXFWZBD1thTLHIZADg2fBNhJ2LrcLCDXftcpM/edit#gid=0
 * SPREADSHEET ID: `15oORluAXFWZBD1thTLHIZADg2fBNhJ2LrcLCDXftcpM`
 
-## Find the WORKSHEET ID
+# Find the WORKSHEET ID
 
 Plug the `SPREADSHEET ID` into this URL:
 
@@ -38,7 +36,7 @@ Example:
 * URL: https://spreadsheets.google.com/feeds/worksheets/15oORluAXFWZBD1thTLHIZADg2fBNhJ2LrcLCDXftcpM/public/basic/od6
 * WORKSHEET ID: `od6`
 
-## Build the JSON URL
+# Build the JSON URL
 
 Plug the `SPREADSHEET ID` and `WORKSHEET ID` into this URL:
 
